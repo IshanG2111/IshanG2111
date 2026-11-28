@@ -4,15 +4,17 @@
 
 **Software Engineering · Full-stack Development · Applied AI**
 
-Building software, exploring systems, and experimenting with technology beyond the conventional.
+Computer Science & Engineering undergraduate building full-stack products, applied ML systems, and developer-facing tools.
 
-<a href="https://portfolio-ishang.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/ishan-ghosh-7b33a4336/">LinkedIn</a> · <a href="mailto:ishan.ghosh2004@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/ishan-ghosh-7b33a4336/">LinkedIn</a> · <a href="https://github.com/IshanG2111">GitHub</a> · <a href="mailto:ishan.ghosh2004@gmail.com">Email</a>
 
 </div>
 
 ---
 
-Computer Science undergraduate at **KIIT University (2027)** interested in product engineering, backend systems, applied machine learning, application security, and creative technology. I like working across the stack—from shaping the interface and user experience to building the systems and workflows behind it.
+## About
+
+I'm pursuing a **B.Tech in Computer Science and Engineering at KIIT (2023–2027)**. My work spans full-stack development, application security, satellite-data machine learning, and interactive software. I enjoy building practical systems—from document-processing workflows and security tooling to data-driven applications.
 
 ## Experience
 
@@ -20,122 +22,110 @@ Computer Science undergraduate at **KIIT University (2027)** interested in produ
 <tr>
 <td width="50%" valign="top">
 
-### Tata Motors
+### Tata Motors Ltd.
 **Software Engineering Intern**  
-<sub>May 2026 – Present</sub>
+<sub>May – June 2026 · Jamshedpur</sub>
 
-Working on a Supplier Relationship Management (SRM) platform for procurement and supplier collaboration, covering workflows around supplier onboarding, RFQs, bids, orders, deliveries and invoices.
+- Developed a full-stack Supplier Relationship Management platform using **React, PHP, MySQL and Tailwind CSS**, digitizing procurement workflows across 4+ stakeholder roles.
+- Built a client-side PDF extraction engine with **pdf.js and regex** to parse RFQs, bids, receipts and invoices for form population and document verification.
+- Integrated REST APIs and Dockerized backend services; deployed React on Vercel, PHP APIs on Render and MySQL on Aiven.
 
 </td>
 <td width="50%" valign="top">
 
-### Tata Cummins
+### Tata Cummins Pvt. Ltd.
 **Software Engineering Intern**  
-<sub>May – June 2025</sub>
+<sub>May – June 2025 · Jamshedpur</sub>
 
-Developed SWM, PFMEA and CP document-viewer applications for enterprise use, deployed across **100+ screens**.
+- Developed an enterprise SOP/SWM documentation platform deployed across **100+ factory-floor displays**.
+- Implemented document search and retrieval for PFMEA and Control Plan documents, reducing retrieval time by **60%** and saving **1,000+ engineering hours annually**.
+- Delivered three production applications: SWM, PFMEA and Control Plan Viewers.
 
 </td>
 </tr>
 </table>
 
-## Selected work
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [ARVE](https://github.com/IshanG2111/ARVE)
-<sub>APPLICATION SECURITY · CODE ANALYSIS</sub>
+### [ARVE — Application Security Platform](https://github.com/IshanG2111/ARVE)
+<sub>APPLICATION SECURITY · FULL-STACK</sub>
 
-Adaptive Remediation & Verification Engine—bringing security findings, code context and remediation reporting into a unified workflow.
+Security dashboard for repository management, scan monitoring and findings.
 
-**My contributions:** ingestion, authentication, frontend workflows, OSV-Scanner and Semgrep integration, report generation.
+- React 19 and TypeScript dashboard with GitHub OAuth.
+- GitHub API integration and repository ingestion, including in-memory archive extraction, commit metadata processing and source-code normalization.
+- OSV-Scanner dependency scanning and Semgrep SAST integration.
+- LLM-generated security reports with a deterministic, rule-based fallback.
 
-<sub>Python · FastAPI · React · TypeScript · Docker</sub>
+**Stack:** React · TypeScript · Python · FastAPI · Docker
 
 </td>
 <td width="50%" valign="top">
 
-### [EcoQuest](https://ecoquest-woad.vercel.app/)
-<sub>PRODUCT ENGINEERING · INTERACTIVE LEARNING</sub>
+### Vrishti AI
+<sub>MACHINE LEARNING · SATELLITE DATA</sub>
 
-An exploratory sustainability-learning experience with gamified progression and an interactive environment.
+Satellite-driven **7-day rainfall forecasting** using INSAT-3DR observations.
 
-<sub>Next.js · TypeScript · Firebase · MongoDB</sub>
+- Processing pipeline covering **1.58M+ observations** across **15,360 meteorological grid cells**.
+- Histogram-based Gradient Boosting model: **R² 0.765**, **11.60 mm RMSE**, **3.95 mm MAE**.
+- React and FastAPI prediction interface with **under 50 ms inference latency**.
 
-[Repository](https://github.com/IshanG2111/EcoQuest) · [Live demo](https://ecoquest-woad.vercel.app/)
+**Stack:** Python · FastAPI · React · TypeScript · scikit-learn
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [वृष्टि AI](https://github.com/IshanG2111/RainFall-Prediction-Model-)
-<sub>ML · SATELLITE DATA</sub>
+### [EcoQuest](https://github.com/IshanG2111/EcoQuest) · [Live](https://ecoquest-woad.vercel.app/)
+<sub>INTERACTIVE LEARNING · FULL-STACK</sub>
 
-Rainfall prediction experimentation using INSAT-3DR meteorological features, data preparation, feature engineering and model evaluation.
+A sustainability platform built around a **260+ node knowledge graph** connecting biodiversity, climate, pollution, policy and environmental data.
 
-<sub>Python · Pandas · scikit-learn · FastAPI</sub>
+- Interactive graph explorer with relationship mapping, timelines, filtering and contextual views.
+- Six simulations, quizzes and gamification.
+- MongoDB-backed progress tracking.
+
+**Stack:** Next.js 15 · TypeScript · MongoDB · Tailwind CSS
 
 </td>
 <td width="50%" valign="top">
 
-### [Aergia Engine](https://aergia-one.vercel.app/)
-<sub>DEVELOPER AUTOMATION · INTEGRATIONS</sub>
+### More experiments
 
-A workflow connecting LeetCode activity with GitHub and Notion to automate tracking and organize problem-solving data.
-
-<sub>React · TypeScript · Node · GitHub API · Notion API</sub>
-
-[Repository](https://github.com/IshanG2111/leetcode-auto-sync) · [Live demo](https://aergia-one.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### [DREAMSCAPE](https://github.com/IshanG2111/DREAMSCAPE)
-<sub>CREATIVE COMPUTING · AUDIOVISUAL DESIGN</sub>
-
-An experimental Windows lyric-wallpaper concept using generative visuals, kinetic typography and audio-aware motion—where words become part of a moving visual composition.
+I also explore creative software, automation, computer vision, generative visuals and interactive 3D in other repositories.
 
 </td>
 </tr>
 </table>
 
-## Technologies
+## Technical skills
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,react,nextjs,nodejs,express,fastapi,mongodb,postgres,firebase,docker,git,github,linux&perline=8" alt="Technologies" />
-</p>
+| Area | Technologies |
+|---|---|
+| **Languages** | Java · Python · JavaScript · TypeScript · SQL · Bash |
+| **Frontend** | React.js · Next.js · Vite · Tailwind CSS · ShadCN UI |
+| **Backend** | Node.js · Express.js · FastAPI · PHP · REST APIs |
+| **Databases** | PostgreSQL · MySQL · MongoDB · Redis |
+| **Tools & Cloud** | Git · GitHub · Docker · GitHub Actions · CI/CD · Vercel · GCP · Postman |
+| **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks · System Design |
 
-| Domain | Tools and technologies |
-|:--|:--|
-| **Languages** | JavaScript · TypeScript · Python · Java · SQL |
-| **Frontend** | React · Next.js · Tailwind CSS · shadcn/ui |
-| **Backend** | Node.js · Express · FastAPI |
-| **Data & infra** | MongoDB · PostgreSQL · Firebase · Redis · Docker |
-| **AI & vision** | scikit-learn · Pandas · OpenCV · MediaPipe |
-| **Workflow** | Git · GitHub Actions · n8n · Vercel |
+## Achievements
 
-## Currently exploring
-
-- Backend engineering and the Java / Spring ecosystem
-- Applied AI, ML workflows and AI-enabled products
-- Application-security tooling and developer workflows
-- Computer vision, creative coding, interactive 3D and generative interfaces
-
-## Outside the code
-
-Cinema, music, photography, video editing, VFX, animation, and experimental visual design. These interests often shape the interfaces and interactive experiences I build.
+- **1,000+ DSA problems** solved across LeetCode, CodeChef and GeeksforGeeks.
+- **MIT Sloan AI Hackathon** — Top 1,500 globally.
+- **Open Source Contributor** — GirlScript Summer of Code 2025.
+- **Gemini Certified University Student** — Google, 2026.
 
 ---
 
 <div align="center">
 
-**[Portfolio](https://portfolio-ishang.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ishan-ghosh-7b33a4336/) · [Email](mailto:ishan.ghosh2004@gmail.com)**
-
-<sub>Thanks for stopping by.</sub>
+<a href="https://www.linkedin.com/in/ishan-ghosh-7b33a4336/">LinkedIn</a> · <a href="mailto:ishan.ghosh2004@gmail.com">Email</a> · <a href="https://github.com/IshanG2111">GitHub</a>
 
 </div>
