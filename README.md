@@ -83,6 +83,19 @@ An interactive sustainability-learning platform built around a knowledge graph c
 | **Tools & Cloud** | Git · GitHub · Docker · GitHub Actions · CI/CD · Vercel · GCP · Postman |
 | **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks · System Design |
 
+## GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=IshanG2111&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshanG2111&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=IshanG2111&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
+</div>
+
 ## Highlights
 
 - **1,000+ DSA problems** solved across LeetCode, CodeChef and GeeksforGeeks.
